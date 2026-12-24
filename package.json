@@ -1,0 +1,11 @@
+{
+  "name": "mailzo-node",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial sample: send email with Mailzo from Node, with safe retries and webhook checks.",
+  "type": "module",
+  "exports": { "types": "./index.d.ts", "default": "./index.js" },
+  "files": ["index.js", "index.d.ts"],
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
